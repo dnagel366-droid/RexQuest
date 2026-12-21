@@ -1,5 +1,5 @@
 # RexQuest 1.0.2
-
+![RexQuest Logo](assets/RexQuest-Logo.png)
 Independent World of Warcraft Forever fork of Polestar 0.5.0.3 by Fitz and contributors. Maintained by Rexus. Interface 16001. English and German.
 
 ## Installation
