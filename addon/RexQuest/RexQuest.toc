@@ -1,0 +1,38 @@
+## X-RexQuest-Upstream: Polestar 0.5.0.3
+## Interface: 16001
+## Title: RexQuest
+## Notes: Leveling guides for World of Warcraft: Forever.
+## Title-deDE: RexQuest
+## Notes-deDE: Leveling-Guides für World of Warcraft: Forever.
+## Author: RexQuest (fork of Polestar by Fitz and contributors)
+## X-License: GPL-3.0-only
+## Version: 1.0.2
+## Category: RexQuest
+## IconTexture: Interface\AddOns\RexQuest\Media\UI\logo
+## AddonCompartmentFunc: RexQuest_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: RexQuest_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: RexQuest_OnAddonCompartmentLeave
+## OptionalDeps: RexQuest_Language, EllesmereUI, TomTom, OpenMap, ErgoBars, Auctionator
+## SavedVariables: RexQuestDB, RexQuestLanguage, RexQuestFlightsDB
+## SavedVariablesPerCharacter: RexQuestCharDB
+
+ClientInfo.lua
+Core\Core.xml
+Theme\Theme.xml
+Nav\Nav.xml
+Quests\Quests.xml
+Maps\Maps.xml
+QoL\QoL.xml
+Lookup\Lookup.xml
+Dungeons\Dungeons.xml
+UI\UI.xml
+Rares\Rares.xml
+Experimental\Pack.lua
+Experimental\MapFrames.lua
+Experimental\Guides.lua
+
+Community.lua
+Cleanup.lua
+
+RexLearning.lua
+RexFeedback.lua

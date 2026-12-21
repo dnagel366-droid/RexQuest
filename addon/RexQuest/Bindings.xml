@@ -1,0 +1,53 @@
+<Bindings>
+	<Binding name="REXQUEST_TOGGLE" category="RexQuest">
+		RexQuest.Bindings.Toggle()
+	</Binding>
+	<Binding name="REXQUEST_HIDE" category="RexQuest">
+		RexQuest.Bindings.Hide()
+	</Binding>
+	<Binding name="REXQUEST_NEXT" category="RexQuest">
+		RexQuest.Bindings.Next()
+	</Binding>
+	<Binding name="REXQUEST_PREV" category="RexQuest">
+		RexQuest.Bindings.Prev()
+	</Binding>
+	<Binding name="REXQUEST_FOCUS" category="RexQuest">
+		RexQuest.Bindings.Focus()
+	</Binding>
+	<Binding name="REXQUEST_MENU" category="RexQuest">
+		RexQuest.Bindings.Menu()
+	</Binding>
+	<Binding name="REXQUEST_FREE_QUESTS" category="RexQuest">
+		RexQuest.Bindings.FreeQuests()
+	</Binding>
+	<Binding name="REXQUEST_GOTO" category="RexQuest">
+		RexQuest.Bindings.GoTo()
+	</Binding>
+	<Binding name="REXQUEST_OPTIONS" category="RexQuest">
+		RexQuest.Bindings.Options()
+	</Binding>
+	<Binding name="REXQUEST_REPORT" category="RexQuest">
+		RexQuest.Bindings.Report()
+	</Binding>
+	<Binding name="REXQUEST_NEXT_WAYPOINT" category="RexQuest">
+		RexQuest.Bindings.NextWaypoint()
+	</Binding>
+	<Binding name="REXQUEST_PREV_WAYPOINT" category="RexQuest">
+		RexQuest.Bindings.PrevWaypoint()
+	</Binding>
+	<Binding name="REXQUEST_REOPEN_TAB" category="RexQuest">
+		RexQuest.Bindings.ReopenTab()
+	</Binding>
+	<Binding name="REXQUEST_PAUSE" category="RexQuest">
+		RexQuest.Bindings.Pause()
+	</Binding>
+	<Binding name="CLICK RexQuestQuestItemButton:LeftButton" category="RexQuest"/>
+	<Binding name="CLICK RexQuestTargetButton:LeftButton" category="RexQuest"/>
+	<Binding name="CLICK RexQuestTargetButton:RightButton" category="RexQuest"/>
+	<Binding name="CLICK RexQuestRareButton:LeftButton" category="RexQuest"/>
+	<Binding name="CLICK RexQuestHearthButton:LeftButton" category="RexQuest"/>
+	<Binding name="CLICK RexQuestStepButton:LeftButton" category="RexQuest"/>
+	<Binding name="CLICK RexQuestStepButton:RightButton" category="RexQuest"/>
+	<Binding name="CLICK RexQuestTravelButton:LeftButton" category="RexQuest"/>
+	<Binding name="CLICK RexQuestBagButton:LeftButton" category="RexQuest"/>
+</Bindings>

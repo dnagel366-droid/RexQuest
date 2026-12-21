@@ -1,0 +1,43 @@
+## X-RexQuest-Upstream: Polestar 0.5.0.3
+## Interface: 16001
+## Title: RexQuest Codex
+## Notes: Part of RexQuest: items, mounts, pets, NPCs, quests and where to get them, dungeons and rares, for Lookup, Dungeons and Rares. Loaded on demand.
+## Title-deDE: RexQuest Codex
+## Notes-deDE: Teil von RexQuest: Gegenstände, Reittiere, Haustiere, NPCs, Quests und wo man sie bekommt, Dungeons und Rares, für Nachschlagen, Dungeons und Rares. Wird bei Bedarf geladen.
+## Author: RexQuest (fork of Polestar by Fitz and contributors)
+## Version: 1.0.2
+## Category: RexQuest
+## Group: RexQuest
+## LoadOnDemand: 1
+## Dependencies: RexQuest
+
+Meta.lua
+Skills1.lua
+Items1.lua
+Items2.lua
+Items3.lua
+Items4.lua
+Items5.lua
+Items6.lua
+Mounts1.lua
+Pets1.lua
+Recipes1.lua
+Tabards1.lua
+Npcs1.lua
+Npcs2.lua
+Npcs3.lua
+Rares1.lua
+Roles1.lua
+Professions1.lua
+RecipeTrainers1.lua
+Objects1.lua
+Treasures1.lua
+Quests1.lua
+Quests2.lua
+Instances1.lua
+Zones1.lua
+Factions1.lua
+Spells1.lua
+Index.lua
+Dungeons1.lua
+

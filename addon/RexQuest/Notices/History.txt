@@ -1,0 +1,70 @@
+RexQuest 1.0.2-rc.1 | WoW Forever 16001 | Release Candidate
+Install all 15 folders under Interface/AddOns. Back up WTF first.
+Support: https://discord.gg/reBdECkDMh
+
+Historical notes from the original test package follow.
+
+RexQuest 0.1.0-beta.5.2.3 RC - see TEST-5.2.3-DE.md
+Private test version based on Polestar 0.5.0.3 for World of Warcraft: Forever.
+
+Install: quit WoW. Extract ALL RexQuest folders directly into
+World of Warcraft/_forever_/Interface/AddOns/
+(on the beta client: _classic_beta_/Interface/AddOns/).
+Start the game. Disable Polestar when testing so the quest automation does
+not run twice. Commands: /rexquest, /rexq, /rexquest guides,
+ /rexquest options, /rexquest language deDE, /rexquest language enUS.
+Use /reload after changing language. German client defaults to German;
+English is the default fallback. Uses separate RexQuest saved variables.
+
+Kept: leveling, free mode, professions, reputation, rare mobs, dungeon
+guides, pathing, travel, waypoint/ground trail, automatic guide quest acceptance
+and turn-in. No gear advice, talent plans, alt UI, extra skin pack or group finder.
+Route-related helpers remain active; independent comfort features disabled.
+See FORK-NOTICE.txt and LICENSE for attribution, changes and release limitations.
+
+Beta 2: Replaced legacy Polestar wordmark textures with REXQUEST text in the sidebar, welcome, settings entry and About view. Unchanged gold star and Winter Veil hat. No guide or routing logic changed.
+
+Beta 3: Renamed the private test fork from RexGuide to RexQuest.
+New addon and SavedVariables filenames. Disable/remove the older RexGuide AddOn folders;
+keep their WTF SavedVariables as a backup. Settings are fresh unless migrated.
+No feature, pathfinding or star/holiday icon changes.
+
+Beta 4: Missing turn-in locations can be recorded directly in the guide.
+Disable automatic turn-in if needed, target the correct NPC, stand next to
+them, and click Record turn-in location (Abgabeort erfassen) before turning in.
+The location is stored account-wide and scoped by faction.
+Export local records: guide menu / Export turn-in locations or /rexquest exportorte.
+Reset an incorrect local entry: /rexquest abgabeortreset QUEST_ID.
+Manual recording: /rexquest abgabeort QUEST_ID.
+Alliance Special Deliveries location is researched but not yet verified in-game.
+
+Beta 4.1: Lookup quest guides no longer mistake observed item-objective
+locations for mandatory collection points for crafted items or the quest's
+starting item. Enemy-capital observation points are also excluded as fallback
+collection targets. Real item sources and NPC turn-in locations are retained.
+Reported example: quest 94245, Barbaric Gloves; the recorded Stormwind
+acquisition point is not required. The neutral Goblin Pit Boss remains the
+turn-in. No database or saved quest progress changes.
+
+Beta 5: separate dungeon and raid auto-hide settings, enabled by default.
+Guide window, guide navigation and step pins return when leaving an instance.
+Manually opening the guide overrides the hiding rule for the current visit.
+Manual navigation overrides (held/picked targets) remain intentional.
+Smart Start: /rexquest start or guide menu / Plan my quest route.
+Established characters (level 10+) with no saved guide and no start choice
+get the chooser after setup rather than an automatic leveling route.
+It counts live log quests, prioritizes placed hand-ins and appropriate
+quests, and compares available leveling suggestions with current and
+completed quests. Known prerequisite chains are retained. The existing
+free mode and hand-in engines are reused. It never abandons quests.
+Existing tabs and character progress are preserved. In-game testing pending.
+
+Beta 5 hotfix 1: fix Engine.carriedTo for synthetic nearby quest rows
+(e.g. quests from a later guide). No settings or quest progress reset.
+
+
+Beta 5.2.1 RC: local report and alternative journey capture. See CHANGELOG-5.2.1.md, RELEASE-STATUS-5.2.1.md and BUILD-UPDATE-DE.md. Public distribution is pending clearance.
+
+Beta 5.2.2 RC: confirmed new flight tickets compete automatically with existing routes. See CHANGELOG-5.2.2.md. Rights clearance remains pending.
+
+Beta 5.2.3 RC: Reports can be shared manually via the Rexus Discord invite. Rights clearance remains pending.

@@ -1,0 +1,19 @@
+## X-RexQuest-Upstream: Polestar 0.5.0.3
+## Interface: 16001
+## Title: RexQuest Quest Database
+## Notes: Quest, NPC, object and item data for RexQuest's quest markers and tooltips. Loaded on demand.
+## Title-deDE: RexQuest Quest-Datenbank
+## Notes-deDE: Quest-, NPC-, Objekt- und Gegenstandsdaten für RexQuests Questmarkierungen und Tooltips. Wird bei Bedarf geladen.
+## Author: RexQuest (fork of Polestar by Fitz and contributors)
+## Version: 1.0.2
+## Category: RexQuest
+## Group: RexQuest
+## LoadOnDemand: 1
+## Dependencies: RexQuest
+
+MapFrames.lua
+Quests.lua
+Npcs.lua
+Objects.lua
+Items.lua
+

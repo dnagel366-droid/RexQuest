@@ -1,0 +1,15 @@
+## X-RexQuest-Upstream: Polestar 0.5.0.3
+## Interface: 16001
+## Title: RexQuest Language
+## Notes: Part of RexQuest: keeps the language chosen in the settings where RexQuest reads it as it loads, so all of RexQuest shows in it.
+## Title-deDE: RexQuest-Sprache
+## Notes-deDE: Teil von RexQuest: hält die in den Einstellungen gewählte Sprache bereit, schon während RexQuest lädt, damit ganz RexQuest in ihr erscheint.
+## Author: RexQuest (fork of Polestar by Fitz and contributors)
+## Version: 1.0.2
+## Category: RexQuest
+## Group: RexQuest
+## SavedVariables: RexQuestLanguageEarly
+## X-License: GPL-3.0-only
+
+Language.lua
+

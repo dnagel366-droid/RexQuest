@@ -1,0 +1,17 @@
+## X-RexQuest-Upstream: Polestar 0.5.0.3
+## Interface: 16001
+## Title: RexQuest Item Data
+## Notes: Item stats for RexQuest's gear advice. Loaded on demand.
+## Title-deDE: RexQuest Gegenstandsdaten
+## Notes-deDE: Gegenstandswerte für RexQuests Ausrüstungsratschläge. Wird bei Bedarf geladen.
+## Author: RexQuest (fork of Polestar by Fitz and contributors)
+## X-License: GPL-3.0-only
+## Version: 1.0.2
+## Category: RexQuest
+## Group: RexQuest
+## LoadOnDemand: 1
+## Dependencies: RexQuest
+
+Items.lua
+Forever.lua
+

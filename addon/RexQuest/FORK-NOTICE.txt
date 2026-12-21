@@ -1,0 +1,69 @@
+RexQuest 0.1.0-beta.5 — private test build, 2026-12-20
+Based on Polestar 0.5.0.3 by Fitz and contributors.
+Original project: https://github.com/fitzforge/polestar
+GPL-3.0-only for the forked Polestar code; original copyright notices and
+third-party data licenses remain in effect. See LICENSE, LICENSE-NODES.txt,
+LICENSE-DATA.txt in each data module, and RexQuest_Nav/CREDITS.md.
+This project is independent and is not endorsed by Polestar or Blizzard.
+
+Changes: RexQuest namespace, folders, saved variables, commands, and addon
+message prefix; EN/deDE language support; remove extra languages, additional
+skin pack, group finder, talent UI, gear-recommendation UI and alt tracking.
+Preserve weapon proficiency metadata for navigation and disable extra QoL
+settings while retaining shared route/guide code.
+
+PRIVATE TEST ONLY: the supplied upstream release ZIP has generated databases
+and materials under separate terms, including QuestieDB facts used in Polestar
+with its maintainers' agreement. Before public distribution verify that all
+third-party permissions apply to this fork, obtain matching build-source inputs,
+and include the full corresponding source and licensing notices. Not yet
+tested inside WoW. Do not upload this beta as a public release.
+
+Beta 2: Replaced legacy Polestar wordmark textures with REXQUEST text in the sidebar, welcome, settings entry and About view. Unchanged gold star and Winter Veil hat. No guide or routing logic changed.
+
+Beta 3: Renamed the private test fork from RexGuide to RexQuest.
+New addon and SavedVariables filenames. Disable/remove the older RexGuide AddOn folders;
+keep their WTF SavedVariables as a backup. Settings are fresh unless migrated.
+No feature, pathfinding or star/holiday icon changes.
+
+Beta 4: Faction-specific turn-in corrections; local capture, export and reset.
+100363, Dokimi: player observation in-game on 2026-12-20.
+100362, Marcy Baker: public facts, not yet verified in-game:
+https://www.foreverdb.app/en/forever/quests/100362/special-deliveries
+https://outof.games/realms/forever/npc/256390-marcy-baker/
+https://www.wowhead.com/forever/npc=256390/marcy-baker
+
+Beta 4.1: Lookup quest guides no longer mistake observed item-objective
+locations for mandatory collection points for crafted items or the quest's
+starting item. Enemy-capital observation points are also excluded as fallback
+collection targets. Real item sources and NPC turn-in locations are retained.
+Reported example: quest 94245, Barbaric Gloves; the recorded Stormwind
+acquisition point is not required. The neutral Goblin Pit Boss remains the
+turn-in. No database or saved quest progress changes.
+
+Beta 5: separate dungeon and raid auto-hide settings, enabled by default.
+Guide window, guide navigation and step pins return when leaving an instance.
+Manually opening the guide overrides the hiding rule for the current visit.
+Manual navigation overrides (held/picked targets) remain intentional.
+Smart Start: /rexquest start or guide menu / Plan my quest route.
+Established characters (level 10+) with no saved guide and no start choice
+get the chooser after setup rather than an automatic leveling route.
+It counts live log quests, prioritizes placed hand-ins and appropriate
+quests, and compares available leveling suggestions with current and
+completed quests. Known prerequisite chains are retained. The existing
+free mode and hand-in engines are reused. It never abandons quests.
+Existing tabs and character progress are preserved. In-game testing pending.
+
+Beta 5 hotfix 1: fix Engine.carriedTo for synthetic nearby quest rows
+(e.g. quests from a later guide). No settings or quest progress reset.
+
+Beta 5.2.1 RC: see RELEASE-STATUS-5.2.1.md, CHANGELOG-5.2.1.md, BUILD-UPDATE-DE.md and TEST-5.2.1-DE.md. Publication is not cleared yet.
+
+Beta 5.2.2 RC: confirmed flight ticket learning; see CHANGELOG-5.2.2.md.
+
+Beta 5.2.3 RC: local report sharing with the Rexus Discord invitation.
+
+2026-12-21 | RexQuest 1.0.2 | Rexus
+Independent fork of Polestar 0.5.0.3. See README.txt and THIRD_PARTY.md.
+Changes since 1.0.1 are version metadata, notices, provenance and packaging.
+Previous test labels describe historical builds. No changes to runtime Lua or game data.

@@ -1,0 +1,9 @@
+-- RexQuest fork, modified 2026-12-20 from Polestar 0.5.0.3; see LICENSE and FORK-NOTICE.txt.
+-- RexQuest_Language holds one saved variable, RexQuestLanguageEarly: the
+-- language chosen in RexQuest's Language setting (nil while it follows the
+-- game). The game hands an addon's saved variables over only after its files
+-- have run, so RexQuest's own copy, RexQuestLanguage, comes too late for what
+-- its files read while they load (the sidebar, the tabs, Travel's leg labels,
+-- key binding names). This folder loads first (RexQuest.toc's OptionalDeps),
+-- so its copy is there when Core/Names.lua starts; Core/Locale.lua writes it.
+-- Contract: RexQuest/Core/Locale.lua. Nothing else runs here.

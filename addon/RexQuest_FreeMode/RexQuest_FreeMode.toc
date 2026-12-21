@@ -1,0 +1,22 @@
+## X-RexQuest-Upstream: Polestar 0.5.0.3
+## Interface: 16001
+## Title: RexQuest Free Mode
+## Notes: Part of RexQuest: Free mode, your own quests as a guide, and the guide that hands in your finished quests. Loaded when one of them opens.
+## Title-deDE: RexQuest-Freimodus
+## Notes-deDE: Teil von RexQuest: der Freimodus, deine eigenen Quests als Guide, und der Guide zum Abgeben erledigter Quests. Wird geladen, wenn einer davon geöffnet wird.
+## Author: RexQuest (fork of Polestar by Fitz and contributors)
+## Version: 1.0.2
+## Category: RexQuest
+## Group: RexQuest
+## LoadOnDemand: 1
+## Dependencies: RexQuest
+## X-License: GPL-3.0-only
+
+Route.lua
+Handins.lua
+Order.lua
+Free.lua
+Hero.lua
+About.lua
+Page.lua
+

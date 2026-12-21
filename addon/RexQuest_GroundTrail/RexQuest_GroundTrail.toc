@@ -1,0 +1,20 @@
+## X-RexQuest-Upstream: Polestar 0.5.0.3
+## Interface: 16001
+## Title: RexQuest Ground Trail
+## Notes: Part of RexQuest: the ground trail, sparkles ahead of you along your route. Loaded when you turn it on.
+## Title-deDE: RexQuest-Bodenspur
+## Notes-deDE: Teil von RexQuest: die Bodenspur, Funken vor dir entlang deiner Route. Wird geladen, wenn du sie einschaltest.
+## Author: RexQuest (fork of Polestar by Fitz and contributors)
+## Version: 1.0.2
+## Category: RexQuest
+## Group: RexQuest
+## LoadOnDemand: 1
+## Dependencies: RexQuest
+## X-License: GPL-3.0-only
+
+Looks.lua
+Math.lua
+Terrain.lua
+Render.lua
+Intro.lua
+

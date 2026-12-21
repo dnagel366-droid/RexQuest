@@ -1,0 +1,25 @@
+## X-RexQuest-Upstream: Polestar 0.5.0.3
+## Interface: 16001
+## Title: RexQuest Nav
+## Notes: Part of RexQuest: walking routes for the arrow, by RexQuest's walking router, started from Shortest Path Forever's pathing (Cillian Berragan, github.com/cjber/shortest-path-forever, used with his permission). Loaded on demand.
+## Title-deDE: RexQuest Navigation
+## Notes-deDE: Teil von RexQuest: Laufwege für den Pfeil, mit RexQuests eigener Wegfindung, entstanden aus der Wegfindung von Shortest Path Forever (Cillian Berragan, github.com/cjber/shortest-path-forever, mit seiner Erlaubnis verwendet). Wird bei Bedarf geladen.
+## Author: RexQuest (fork of Polestar by Fitz and contributors)
+## Version: 1.0.2
+## Category: RexQuest
+## Group: RexQuest
+## LoadOnDemand: 1
+## Dependencies: RexQuest
+## X-License: GPL-3.0-or-later
+
+Nav\Nav.xml
+Trails\Trails.lua
+Routing\Costs.lua
+Routing\Doorways.lua
+Routing\PathGrid.lua
+Routing\LiftWalk.lua
+Routing\Passages.lua
+Routing\Path.lua
+Routing\PathJobs.lua
+API.lua
+
